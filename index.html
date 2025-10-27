@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Exam Results Dashboard</title>
+  </head>
+  <body>
+    <div class="dashboard">
+      <header class="dashboard-header">
+        <h1>Dashboard</h1>
+        <p class="student-info">
+          Student ID: 2024-ST-001 | Semester: Fall 2024
+        </p>
+      </header>
+
+      <main class="dashboard-content">
+        <!-- Performance Summary -->
+        <section class="summary-section">
+          <h2>Performance Summary</h2>
+          <div class="summary-grid">
+            <div class="summary-card">
+              <div class="summary-label">Overall GPA</div>
+              <div class="summary-value">3.75</div>
+              <div class="summary-grade">A-</div>
+            </div>
+            <div class="summary-card">
+              <div class="summary-label">Total Credits</div>
+              <div class="summary-value">18</div>
+              <div class="summary-grade">Units</div>
+            </div>
+            <div class="summary-card">
+              <div class="summary-label">Courses Passed</div>
+              <div class="summary-value">6/6</div>
+              <div class="summary-grade">100%</div>
+            </div>
+            <div class="summary-card">
+              <div class="summary-label">Highest Score</div>
+              <div class="summary-value">96</div>
+              <div class="summary-grade">Math</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Subject List -->
+        <section class="subjects-section">
+          <h2>Subject List</h2>
+          <div class="subjects-list">
+            <div class="subject-item">
+              <div class="subject-header">
+                <span class="subject-code">MATH301</span>
+                <span class="subject-credits">3 Credits</span>
+              </div>
+              <div class="subject-name">Advanced Calculus</div>
+              <div class="subject-grade grade-a">A+</div>
+            </div>
+
+            <div class="subject-item">
+              <div class="subject-header">
+                <span class="subject-code">PHYS202</span>
+                <span class="subject-credits">4 Credits</span>
+              </div>
+              <div class="subject-name">Quantum Physics</div>
+              <div class="subject-grade grade-a">A</div>
+            </div>
+
+            <div class="subject-item">
+              <div class="subject-header">
+                <span class="subject-code">CHEM101</span>
+                <span class="subject-credits">3 Credits</span>
+              </div>
+              <div class="subject-name">Organic Chemistry</div>
+              <div class="subject-grade grade-b">B+</div>
+            </div>
+
+            <div class="subject-item">
+              <div class="subject-header">
+                <span class="subject-code">ENG205</span>
+                <span class="subject-credits">2 Credits</span>
+              </div>
+              <div class="subject-name">Academic Writing</div>
+              <div class="subject-grade grade-a">A-</div>
+            </div>
+
+            <div class="subject-item">
+              <div class="subject-header">
+                <span class="subject-code">HIST103</span>
+                <span class="subject-credits">3 Credits</span>
+              </div>
+              <div class="subject-name">Modern World History</div>
+              <div class="subject-grade grade-b">B</div>
+            </div>
+
+            <div class="subject-item">
+              <div class="subject-header">
+                <span class="subject-code">CS250</span>
+                <span class="subject-credits">3 Credits</span>
+              </div>
+              <div class="subject-name">Data Structures</div>
+              <div class="subject-grade grade-a">A+</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Grades Table -->
+        <section class="grades-section">
+          <h2>Detailed Grades</h2>
+          <div class="table-wrapper">
+            <table class="grades-table">
+              <thead>
+                <tr>
+                  <th>Subject Code</th>
+                  <th>Subject Name</th>
+                  <th>Midterm</th>
+                  <th>Final</th>
+                  <th>Assignments</th>
+                  <th>Total</th>
+                  <th>Grade</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-label="Subject Code">MATH301</td>
+                  <td data-label="Subject Name">Advanced Calculus</td>
+                  <td data-label="Midterm">48/50</td>
+                  <td data-label="Final">96/100</td>
+                  <td data-label="Assignments">28/30</td>
+                  <td data-label="Total">96%</td>
+                  <td data-label="Grade">
+                    <span class="grade-badge grade-a">A+</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Subject Code">PHYS202</td>
+                  <td data-label="Subject Name">Quantum Physics</td>
+                  <td data-label="Midterm">42/50</td>
+                  <td data-label="Final">88/100</td>
+                  <td data-label="Assignments">27/30</td>
+                  <td data-label="Total">88%</td>
+                  <td data-label="Grade">
+                    <span class="grade-badge grade-a">A</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Subject Code">CHEM101</td>
+                  <td data-label="Subject Name">Organic Chemistry</td>
+                  <td data-label="Midterm">40/50</td>
+                  <td data-label="Final">82/100</td>
+                  <td data-label="Assignments">25/30</td>
+                  <td data-label="Total">82%</td>
+                  <td data-label="Grade">
+                    <span class="grade-badge grade-b">B+</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Subject Code">ENG205</td>
+                  <td data-label="Subject Name">Academic Writing</td>
+                  <td data-label="Midterm">45/50</td>
+                  <td data-label="Final">86/100</td>
+                  <td data-label="Assignments">28/30</td>
+                  <td data-label="Total">89%</td>
+                  <td data-label="Grade">
+                    <span class="grade-badge grade-a">A-</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Subject Code">HIST103</td>
+                  <td data-label="Subject Name">Modern World History</td>
+                  <td data-label="Midterm">38/50</td>
+                  <td data-label="Final">80/100</td>
+                  <td data-label="Assignments">24/30</td>
+                  <td data-label="Total">79%</td>
+                  <td data-label="Grade">
+                    <span class="grade-badge grade-b">B</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Subject Code">CS250</td>
+                  <td data-label="Subject Name">Data Structures</td>
+                  <td data-label="Midterm">49/50</td>
+                  <td data-label="Final">95/100</td>
+                  <td data-label="Assignments">30/30</td>
+                  <td data-label="Total">97%</td>
+                  <td data-label="Grade">
+                    <span class="grade-badge grade-a">A+</span>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Grade Legend -->
+        <section class="legend-section">
+          <h3>Grade Scale</h3>
+          <div class="legend-grid">
+            <div class="legend-item">
+              <span class="grade-badge grade-a">A+</span>
+              <span>93-100%</span>
+            </div>
+            <div class="legend-item">
+              <span class="grade-badge grade-a">A</span>
+              <span>85-92%</span>
+            </div>
+            <div class="legend-item">
+              <span class="grade-badge grade-a">A-</span>
+              <span>80-84%</span>
+            </div>
+            <div class="legend-item">
+              <span class="grade-badge grade-b">B+</span>
+              <span>77-79%</span>
+            </div>
+            <div class="legend-item">
+              <span class="grade-badge grade-b">B</span>
+              <span>73-76%</span>
+            </div>
+            <div class="legend-item">
+              <span class="grade-badge grade-b">B-</span>
+              <span>70-72%</span>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="dashboard-footer">
+        <p>Generated on October 14, 2025 | Academic Year 2024-2025</p>
+      </footer>
+    </div>
+  </body>
+</html>
